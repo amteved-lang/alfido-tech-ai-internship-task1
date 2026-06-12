@@ -1,0 +1,298 @@
+CustomerID,Gender,Age,Salary,ContractType,MonthlyCharges,TotalCharges,Churn
+1,Male,50,73158,One year,115,1380,No
+2,Male,32,56962,Two year,91,1183,No
+3,Female,23,94735,Two year,93,651,Yes
+4,Male,54,88707,One year,106,3180,No
+5,Male,63,53431,Month-to-month,155,3100,No
+6,Male,65,91886,Two year,90,900,No
+7,Male,30,49502,Month-to-month,164,5412,No
+8,Female,30,58897,Month-to-month,159,5247,Yes
+9,Male,65,94900,Two year,90,1710,No
+10,Female,61,58939,Month-to-month,145,3915,No
+11,Female,50,80758,Two year,99,693,No
+12,Female,35,67606,Two year,95,1805,No
+13,Male,61,59276,Month-to-month,157,3140,No
+14,Female,46,56243,One year,107,1498,No
+15,Male,22,83984,Two year,88,1496,No
+16,Male,32,57002,One year,97,776,No
+17,Male,63,61854,One year,101,1414,No
+18,Female,54,58599,Month-to-month,163,1630,No
+19,Female,43,59538,One year,97,970,No
+20,Male,22,52412,One year,108,1296,Yes
+21,Male,36,57361,Month-to-month,152,3648,Yes
+22,Male,53,57403,Two year,94,1692,No
+23,Male,57,90820,Month-to-month,161,5313,No
+24,Male,27,64467,Two year,99,2475,No
+25,Male,49,56976,Month-to-month,172,1032,Yes
+26,Female,34,90016,Month-to-month,145,1885,Yes
+27,Female,58,66968,Month-to-month,163,3260,Yes
+28,Female,53,85647,One year,111,3885,No
+29,Female,33,87733,One year,97,2134,Yes
+30,Female,38,84850,One year,96,3168,Yes
+31,Male,53,42392,One year,96,2496,No
+32,Female,27,56919,One year,105,3045,Yes
+33,Male,59,37327,One year,96,1056,No
+34,Male,37,60184,Month-to-month,145,3045,Yes
+35,Female,57,41546,One year,113,2825,No
+36,Female,62,54360,Month-to-month,178,4094,No
+37,Male,49,43120,Month-to-month,162,5832,No
+38,Male,28,81843,Month-to-month,141,846,Yes
+39,Female,26,87260,Two year,96,1344,No
+40,Female,37,36154,Two year,88,2552,No
+41,Male,29,40539,Two year,90,1890,Yes
+42,Male,46,81940,Month-to-month,157,1099,No
+43,Female,62,63643,One year,95,1805,No
+44,Female,29,81214,One year,95,1995,Yes
+45,Male,43,54830,Month-to-month,169,1859,No
+46,Male,29,54738,Month-to-month,160,5600,Yes
+47,Male,54,64124,Month-to-month,158,1422,Yes
+48,Male,38,91491,Two year,101,2626,No
+49,Female,62,68828,Two year,104,1976,No
+50,Male,54,93483,Month-to-month,160,4480,Yes
+51,Male,39,69584,Month-to-month,142,1846,Yes
+52,Female,53,39014,Two year,89,3204,No
+53,Female,47,35784,Two year,96,1536,No
+54,Male,50,40801,Two year,90,2070,No
+55,Male,28,59376,One year,114,684,Yes
+56,Female,37,45893,Two year,102,3366,No
+57,Female,44,94326,Month-to-month,164,5084,Yes
+58,Male,43,90609,Two year,104,2600,Yes
+59,Male,64,37491,Month-to-month,147,3822,Yes
+60,Female,26,56606,Month-to-month,171,4275,Yes
+61,Male,61,42987,Month-to-month,169,4056,No
+62,Male,40,63251,One year,99,3069,No
+63,Male,30,69699,Month-to-month,140,2800,Yes
+64,Female,46,80543,Two year,88,1848,No
+65,Female,26,82893,One year,97,1649,No
+66,Male,58,42253,Month-to-month,153,5049,Yes
+67,Male,51,65445,Two year,92,1564,No
+68,Female,42,64222,Month-to-month,169,1690,Yes
+69,Female,26,66843,Month-to-month,170,2550,Yes
+70,Female,53,76975,One year,98,2058,Yes
+71,Male,23,64168,Two year,99,2277,No
+72,Male,54,40052,One year,99,1683,No
+73,Male,61,38913,Month-to-month,168,3024,Yes
+74,Female,23,66996,Month-to-month,174,4872,Yes
+75,Female,50,84049,One year,96,2304,No
+76,Female,32,35412,Month-to-month,164,4264,No
+77,Female,31,73756,Two year,90,1980,No
+78,Female,39,40104,Two year,92,1564,No
+79,Male,44,82320,Month-to-month,169,3718,Yes
+80,Female,46,85517,Month-to-month,158,3476,Yes
+81,Male,62,59466,Month-to-month,146,4818,No
+82,Female,40,40486,Month-to-month,144,1152,No
+83,Female,42,75419,Two year,103,3090,No
+84,Male,63,56689,Month-to-month,170,5270,Yes
+85,Male,50,72098,One year,109,1853,No
+86,Female,65,42056,Month-to-month,146,2774,No
+87,Female,30,62569,Two year,89,890,No
+88,Female,40,63295,Month-to-month,140,3780,No
+89,Male,28,72080,One year,98,1078,No
+90,Male,65,73069,One year,104,3224,No
+91,Female,24,55652,Month-to-month,167,5845,Yes
+92,Female,29,48116,Two year,94,564,No
+93,Female,46,68591,One year,115,1265,No
+94,Male,53,57700,Month-to-month,160,3360,No
+95,Male,58,60826,One year,112,2240,No
+96,Female,36,87638,Two year,90,1890,No
+97,Male,33,69121,Two year,95,1045,No
+98,Female,29,44337,Month-to-month,165,2145,Yes
+99,Female,49,62355,Month-to-month,175,5600,No
+100,Male,30,48216,Month-to-month,152,5016,Yes
+101,Male,56,87476,Two year,92,1840,No
+102,Female,51,58793,One year,99,2772,No
+103,Female,22,69961,Two year,104,1664,No
+104,Male,46,55309,Two year,104,1872,Yes
+105,Male,56,43702,Month-to-month,145,4785,No
+106,Male,26,73757,Two year,92,2392,No
+107,Female,40,48456,Month-to-month,148,2812,Yes
+108,Male,34,92091,Month-to-month,179,1253,Yes
+109,Female,60,49489,One year,97,3104,No
+110,Male,65,76348,Month-to-month,156,3276,No
+111,Male,36,36252,One year,96,1536,No
+112,Female,55,41949,One year,112,3920,No
+113,Male,55,52715,One year,95,2755,No
+114,Female,63,91882,One year,98,1470,No
+115,Female,38,54963,Month-to-month,144,1008,No
+116,Female,34,74037,One year,110,1760,Yes
+117,Male,44,75118,One year,105,2835,No
+118,Female,61,77679,Month-to-month,171,1368,No
+119,Female,40,92108,Month-to-month,167,2505,Yes
+120,Male,27,74144,Month-to-month,173,3806,Yes
+121,Male,48,58624,Month-to-month,161,3220,Yes
+122,Male,38,64721,Two year,95,2090,No
+123,Female,36,35302,Month-to-month,161,3059,No
+124,Male,35,79247,One year,108,3456,No
+125,Male,24,53030,Two year,98,1960,Yes
+126,Female,59,74650,Month-to-month,164,4592,Yes
+127,Female,60,86128,Two year,99,2970,No
+128,Female,46,77563,Month-to-month,180,3240,Yes
+129,Female,43,49369,One year,102,2244,No
+130,Female,62,54123,One year,96,3072,No
+131,Male,27,38812,Two year,93,1023,Yes
+132,Female,51,91138,Month-to-month,169,6084,Yes
+133,Male,24,59818,Month-to-month,176,1584,No
+134,Female,23,76427,Two year,91,1820,No
+135,Male,51,53935,One year,96,1920,No
+136,Female,65,41469,Two year,91,2184,No
+137,Female,33,37048,One year,100,1000,No
+138,Male,57,74756,One year,95,1045,No
+139,Female,26,57422,One year,96,1728,No
+140,Female,22,36342,One year,111,1554,No
+141,Female,59,61614,Two year,104,1040,No
+142,Female,35,36908,One year,103,721,Yes
+143,Male,22,40415,One year,102,1632,No
+144,Female,51,93658,Month-to-month,144,3456,No
+145,Female,25,51984,Two year,105,1365,No
+146,Female,35,74711,One year,100,600,No
+147,Male,54,54096,Month-to-month,141,2679,Yes
+148,Female,60,36970,Month-to-month,142,1704,No
+149,Female,36,89894,One year,114,3990,No
+150,Female,50,45789,Two year,92,2944,No
+151,Female,25,54029,One year,99,3168,No
+152,Female,59,90180,Month-to-month,175,3150,Yes
+153,Female,36,70996,One year,109,981,No
+154,Female,48,51478,One year,98,882,No
+155,Male,26,40779,Month-to-month,149,1937,Yes
+156,Female,44,35814,Month-to-month,151,4681,No
+157,Female,39,52368,Month-to-month,179,5907,No
+158,Female,57,50343,One year,99,1287,No
+159,Male,49,79409,Month-to-month,168,3192,No
+160,Female,32,48718,Month-to-month,176,4576,Yes
+161,Female,44,54256,Month-to-month,179,3580,Yes
+162,Male,30,92545,Two year,96,768,No
+163,Male,47,78082,Two year,94,2162,No
+164,Male,38,41783,Month-to-month,163,4890,Yes
+165,Female,45,81240,Month-to-month,161,4991,Yes
+166,Male,28,39944,Two year,104,2600,No
+167,Female,61,90856,Month-to-month,171,3078,Yes
+168,Male,40,62965,Month-to-month,168,3696,Yes
+169,Female,37,63071,One year,95,1805,No
+170,Female,23,41645,Month-to-month,169,1859,No
+171,Female,22,87487,Two year,94,752,No
+172,Female,40,45093,One year,95,2660,No
+173,Female,28,50708,Month-to-month,142,4118,Yes
+174,Male,29,91373,Month-to-month,176,1408,No
+175,Female,29,42970,Month-to-month,153,4437,No
+176,Female,25,89771,One year,115,2185,Yes
+177,Female,39,41150,One year,95,2660,No
+178,Female,40,48859,One year,112,784,No
+179,Male,41,54978,Month-to-month,141,1128,No
+180,Female,41,49596,Month-to-month,169,2366,Yes
+181,Female,56,89771,Two year,99,2871,No
+182,Female,44,55607,Month-to-month,156,2964,No
+183,Female,46,58752,Month-to-month,143,4433,Yes
+184,Male,55,43996,Month-to-month,157,4082,No
+185,Male,59,61657,One year,100,3100,No
+186,Male,63,51725,Month-to-month,170,1870,No
+187,Female,33,81828,One year,101,1515,No
+188,Female,42,59027,Two year,101,707,No
+189,Male,22,54250,Month-to-month,165,5610,Yes
+190,Female,32,59063,Two year,94,1222,No
+191,Female,45,39853,Month-to-month,172,5332,Yes
+192,Female,40,36762,Two year,104,3640,No
+193,Male,55,82304,Two year,96,1344,No
+194,Male,46,35060,One year,104,3120,No
+195,Male,58,55587,One year,100,700,No
+196,Male,65,84082,Two year,104,1560,No
+197,Male,33,36341,Two year,95,3420,No
+198,Male,58,37421,One year,102,3060,No
+199,Female,36,88145,Month-to-month,165,3300,Yes
+200,Female,28,76360,Month-to-month,160,4320,No
+201,Female,36,43820,One year,113,2373,Yes
+202,Male,44,69268,One year,114,1368,No
+203,Male,63,35614,Month-to-month,170,4930,Yes
+204,Female,55,51514,One year,102,3162,No
+205,Female,60,91846,Two year,91,3094,No
+206,Male,39,83288,Two year,97,1649,No
+207,Male,56,87393,Two year,100,1800,No
+208,Female,56,65586,Two year,104,3536,No
+209,Female,37,54895,Month-to-month,149,5215,Yes
+210,Male,41,47676,One year,111,888,No
+211,Female,51,69801,Month-to-month,176,5280,Yes
+212,Male,36,70400,Month-to-month,163,1467,Yes
+213,Female,58,94452,Month-to-month,145,1740,No
+214,Female,45,75970,Two year,89,2670,No
+215,Female,29,91979,Two year,100,1900,Yes
+216,Female,47,52320,Month-to-month,142,4118,Yes
+217,Male,44,86888,One year,114,3534,No
+218,Male,63,53850,Two year,104,3016,No
+219,Male,59,89028,Month-to-month,164,2296,No
+220,Male,55,52674,Two year,90,2880,No
+221,Male,24,72784,Two year,97,1358,No
+222,Male,26,93762,Month-to-month,163,5379,Yes
+223,Female,26,40295,One year,100,1000,Yes
+224,Male,49,55420,Two year,105,1365,No
+225,Female,50,53546,Two year,95,665,No
+226,Male,54,93629,One year,110,1430,No
+227,Male,62,74692,Two year,97,873,No
+228,Female,28,83874,Two year,97,1455,No
+229,Male,51,77534,Month-to-month,175,1225,No
+230,Male,33,68062,Month-to-month,152,2888,Yes
+231,Male,38,66966,Month-to-month,163,2934,No
+232,Female,40,82517,Month-to-month,180,1260,Yes
+233,Female,36,60821,Two year,91,2275,No
+234,Female,25,82295,One year,111,1665,No
+235,Female,47,46383,Month-to-month,153,3060,No
+236,Female,56,56427,Two year,94,3196,No
+237,Female,36,62570,Month-to-month,162,5022,Yes
+238,Female,50,92859,Month-to-month,152,2128,Yes
+239,Male,50,45396,Month-to-month,171,1197,No
+240,Female,43,46722,Month-to-month,156,5460,Yes
+241,Female,50,88268,Two year,92,2944,No
+242,Male,26,40626,Month-to-month,177,3540,No
+243,Male,46,52175,Month-to-month,154,2618,Yes
+244,Female,46,40776,Month-to-month,147,2940,Yes
+245,Female,28,52343,Month-to-month,163,5379,No
+246,Female,36,38224,Month-to-month,146,3212,No
+247,Female,57,43712,Month-to-month,161,4347,Yes
+248,Female,45,51967,Month-to-month,152,3344,Yes
+249,Female,51,65015,Month-to-month,170,1870,Yes
+250,Male,46,86195,Two year,95,1520,No
+251,Female,62,78408,Month-to-month,171,3420,No
+252,Female,49,83787,Month-to-month,179,4117,Yes
+253,Female,54,62424,Two year,88,1584,No
+254,Female,60,78201,Two year,101,3131,No
+255,Female,63,44078,One year,102,1632,No
+256,Male,27,53440,Two year,94,3384,No
+257,Female,33,89535,Two year,102,3264,No
+258,Male,41,67975,One year,97,3492,No
+259,Female,35,81026,One year,106,2968,No
+260,Male,40,55022,One year,107,1391,No
+261,Male,53,84458,Month-to-month,145,3335,No
+262,Male,53,92655,Two year,90,2970,No
+263,Male,50,51309,Month-to-month,172,2064,Yes
+264,Female,42,84310,Month-to-month,163,4075,No
+265,Female,65,71221,Two year,105,2310,No
+266,Male,57,60849,One year,98,686,No
+267,Female,27,80350,Month-to-month,151,1208,Yes
+268,Female,42,54342,Month-to-month,165,2145,Yes
+269,Female,44,46561,Month-to-month,153,1071,Yes
+270,Male,59,39648,Month-to-month,153,4437,No
+271,Female,23,38814,Month-to-month,164,4920,Yes
+272,Male,58,88508,Month-to-month,179,3043,Yes
+273,Male,44,71142,Month-to-month,149,1192,Yes
+274,Female,31,40724,Month-to-month,169,2366,Yes
+275,Female,29,48994,Two year,98,980,No
+276,Female,58,61928,Two year,99,2871,No
+277,Male,27,35619,One year,114,2622,No
+278,Male,58,60619,Month-to-month,140,3920,Yes
+279,Male,26,64856,One year,108,1836,Yes
+280,Male,45,73138,Month-to-month,173,5190,No
+281,Male,60,89494,Month-to-month,162,2754,No
+282,Male,37,36969,Month-to-month,147,3381,Yes
+283,Male,29,58196,Month-to-month,144,2880,Yes
+284,Female,22,82414,Two year,98,1470,Yes
+285,Female,38,59089,Two year,95,2090,Yes
+286,Female,46,89061,Two year,88,2112,No
+287,Female,26,61984,Month-to-month,167,1169,No
+288,Female,30,42848,Two year,100,1400,Yes
+289,Male,62,74882,Two year,93,1767,No
+290,Male,27,71321,Two year,96,2688,No
+291,Male,22,36367,Month-to-month,146,4380,Yes
+292,Male,33,72574,One year,113,3729,No
+293,Male,53,63144,Month-to-month,177,5487,No
+294,Female,35,60537,One year,97,2522,No
+295,Female,23,78461,Two year,99,990,No
+296,Male,36,46563,One year,105,2205,No
+297,Female,65,48178,One year,115,3220,No
